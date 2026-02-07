@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 mês com você, Ariely ❤️</title>
+
+<style>
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-120vh) scale(1.4); opacity: 0; }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+  color: #fff;
+}
+
+.heart {
+  position: fixed;
+  bottom: -10px;
+  color: rgba(255,255,255,0.9);
+  animation: float linear infinite;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 25px;
+  max-width: 520px;
+  width: 90%;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1em;
+  margin-bottom: 18px;
+  opacity: 0.9;
+}
+
+p {
+  font-size: 1.05em;
+  line-height: 1.7;
+}
+
+.divider {
+  margin: 22px auto;
+  width: 60%;
+  height: 1px;
+  background: rgba(255,255,255,0.6);
+}
+
+.music-button {
+  display: block;
+  margin: 25px auto 10px;
+  padding: 15px 22px;
+  background: #ff4d6d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 1.1em;
+  font-weight: bold;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.music-button:hover {
+  background: #ff2f5b;
+  transform: scale(1.05);
+}
+
+.footer {
+  margin-top: 20px;
+  font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for (let i = 0; i < 30; i++) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 18 + 16) + "px";
+  heart.style.animationDuration = (Math.random() * 6 + 6) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+<div class="container">
+  <div class="card">
+    <h1>1 mês com você, Ariely ❤️</h1>
+    <div class="subtitle">Nosso primeiro capítulo juntos</div>
+
+    <p>
+      Ariely,<br><br>
+      Hoje completamos 1 mês juntos, e eu quis fazer algo especial pra você.
+      Mesmo sendo tudo online, o que eu sinto por você é verdadeiro e vem do coração.
+      <br><br>
+      Você conseguiu, em pouco tempo, ocupar um espaço enorme na minha vida.
+      Cada conversa, cada risada e cada momento com você fazem meus dias melhores.
+      <br><br>
+      Que esse seja apenas o começo da nossa história.
+      Eu gosto muito de você ❤️
+      <br><br>
+      Feliz 1 mês pra nós 💕
+    </p>
+
+    <div class="divider"></div>
+
+    <a class="music-button"
+       href="https://youtu.be/1LBkkGtRBwc?si=u-tH8FqClC8XW6Bf"
+       target="_blank">
+       ▶️ Aperta aqui pra ouvir nossa música
+    </a>
+
+    <div class="footer">
+      Com carinho ❤️
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
